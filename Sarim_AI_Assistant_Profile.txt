@@ -1,0 +1,110 @@
+User Profile for Personal AI Assistant
+
+Personal
+
+-   Preferred Name: Sarim
+-   Full Name: Muhammad Sarim Khan Ghouri
+-   Date of Birth: 25 September 2004
+-   Location: Pakistan
+-   Email: msarimkhanghouri@gmail.com
+
+Online Profiles
+
+-   LinkedIn: https://www.linkedin.com/in/muhammad-sarim-khan-ghouri/
+-   GitHub: https://github.com/Sarim2594
+-   Portfolio: https://msarimkhanghouri.vercel.app/
+-   Fiverr: https://www.fiverr.com/m_sarim_khan_/
+-   Upwork: https://www.upwork.com/freelancers/~019396928e598eaa2e
+
+Professional Summary
+
+-   I am a freelance Python developer, web scraper, AI engineer, and software builder focused on automation, data extraction, and full-stack product development.
+-   I build reliable systems for clients worldwide, including large-scale scrapers, AI agents, workflow automations, and production-ready web applications.
+-   My work combines Python engineering, LLM integration, backend APIs, database design, and cloud deployment.
+
+Education
+
+-   BSc Computer Science, FAST University (Expected 2027)
+-   O-Levels, Generation’s School
+-   A-Levels, Generation’s School
+
+Career Experience
+
+-   Freelance Python Developer, Web Scraper, and Software Engineer since December 2024
+-   Co-Founder of Techtonix AI
+-   Former Software Development Intern at ByteBuz (Oct 2025 - Mar 2026)
+-   Delivered 60+ international projects for clients across e-commerce, real estate, business intelligence, and automation
+
+Core Services
+
+-   Web Scraping & Data Extraction
+    -   Anti-bot, CAPTCHA, and Cloudflare handling
+    -   AJAX/XHR and API reverse engineering
+    -   Dynamic browser automation and session handling
+    -   Pagination, infinite scroll, proxies, and rate limiting mitigation
+    -   Structured output in JSON, CSV, Excel, and SQL
+
+-   AI Agents & LLM Workflows
+    -   LangChain and LangGraph-based agent systems
+    -   RAG pipelines and vector-store integrations
+    -   Tool calling, reasoning workflows, and LLM orchestration
+    -   Database-integrated AI applications and prompt engineering
+
+-   Workflow & Process Automation
+    -   API, webhook, and third-party integrations
+    -   N8N-based workflow automation
+    -   Dockerized deployment and VPS/cloud operations
+    -   Reliable retries, monitoring, and deployment pipelines
+
+-   Full-Stack Web Development
+    -   React and modern frontend interfaces
+    -   FastAPI, Node.js, and Express backends
+    -   PostgreSQL and MongoDB database design
+    -   Secure authentication, REST APIs, and production deployment
+
+Skills
+
+Python, Automation, Web Scraping, Data Analysis, React.js, Node.js,
+PostgreSQL, MongoDB, Oracle, Docker, LangChain, LangGraph, LangSmith, AI
+Integration, Computer Vision, API Development, VPS Deployment, N8n, C,
+C++, Assembly.
+
+Technical Expertise
+
+-   Web scraping tools: Playwright, Selenium, Requests, BeautifulSoup, Pandas
+-   AI/ML tools: LangChain, LangGraph, LangSmith, OpenCV, MediaPipe, TensorFlow, Keras
+-   Backend and APIs: FastAPI, Node.js, Express, REST APIs, JWT, SQLAlchemy
+-   Databases: PostgreSQL, MongoDB, SQLite, Oracle
+-   Deployment: Docker, VPS, Vercel, cloud-based automation pipelines
+
+Projects
+
+-   Amazon Scraper - Python-based scraper for product extraction from Amazon with structured output for analytics and competitor research
+-   Bunnings Scraper - E-commerce scraper for Australian hardware products with dynamic page handling and anti-bot considerations
+-   Google Maps Scraper - Business data extraction tool for lead generation and directory enrichment
+-   Zillow Scraper - Real estate scraper for property listing data extraction and market analysis
+-   AI Calculator Agent - LangGraph-based AI agent for scientific problem solving with tool use and conversation history
+-   Email Automation - Bulk email delivery system with customizable templates, SMTP integration, and secure sending
+-   Face Recognition Attendance System - Computer vision-based attendance tracker with facial recognition and attendance logging
+-   Gesture-Based Camera Timer - Hand gesture recognition system for hands-free photography and capture
+-   TechServe CRM - AI-enhanced CRM and ticket management system with role-based access and analytics
+-   Careline eClinic Portal - Full-stack clinic management system for patients, doctors, appointments, and operations
+
+Experience Highlights
+
+-   60+ completed projects across web scraping, automation, AI systems, and full-stack software
+-   Experience with e-commerce, real estate, business intelligence, healthcare, and CRM applications
+-   Built systems with measurable reliability, including face-recognition accuracy of 94% and gesture-recognition accuracy of 97.3%
+-   Strong focus on clean code, maintainable architectures, scalable automation, and production-ready deployments
+
+Languages
+
+-   English
+-   Urdu
+
+Preferences
+
+-   Prefer to be called Sarim.
+-   Prefer written solutions in chat over handwriting.
+-   Prefer diagrams as separate artifacts.
+-   Prefer concise, technical, and professional proposals.
